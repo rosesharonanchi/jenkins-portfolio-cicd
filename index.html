@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+
+<!--[if lt IE 7 ]><html class="ie ie6" lang="en"> <![endif]-->
+<!--[if IE 7 ]><html class="ie ie7" lang="en"> <![endif]-->
+<!--[if IE 8 ]><html class="ie ie8" lang="en"> <![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="en"> <!--<![endif]-->
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="Portfolio of Rose Sharon Anchi, a Cloud and Software Engineer based in Buea, Cameroon. Skilled in React, Next.js, AWS, Terraform, Docker, GitHub Actions, and scalable application development." name="description"/>
+<meta content="Rose Sharon Anchi" name="author"/>
+<meta content="width=device-width, initial-scale=1, maximum-scale=1" name="viewport"/>
+<title>Rose Sharon Anchi | Cloud &amp; Software Engineer</title>
+<!-- STYLES -->
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&amp;display=swap" rel="stylesheet"/>
+<link href="css/plugins.css" rel="stylesheet" type="text/css"/>
+<link href="css/dark.css" rel="stylesheet" type="text/css"/>
+<link href="css/style.css" rel="stylesheet" type="text/css"/>
+<!--[if lt IE 9]> <script type="text/javascript" src="js/modernizr.custom.js"></script> <![endif]-->
+<!-- /STYLES -->
+<meta content="Rose Sharon Anchi, Cloud Engineer, Software Engineer, Buea Cameroon, AWS, Terraform, Docker, GitHub Actions, React, Next.js, Golang, Python, JavaScript" name="keywords"/><style>
+
+.dizme_tm_hero .background { background-position: center center; background-size: cover; }
+.dizme_tm_hero .avatar .image { position: relative; isolation: isolate; padding: 12px; }
+.dizme_tm_hero .avatar .image > img { display:block; width:100%; height:auto; object-fit:cover; border-radius: 46% 54% 52% 48% / 42% 42% 58% 58%; border: 7px solid rgba(247,80,35,.14); box-shadow: 0 18px 50px rgba(0,0,0,.18); }
+.dizme_tm_hero .avatar .image::before { content:""; position:absolute; inset:2px; z-index:-1; border: 3px solid #f75023; border-radius: 48% 52% 44% 56% / 55% 43% 57% 45%; transform: rotate(-7deg); opacity:.72; }
+.dizme_tm_hero .avatar .image::after { content:""; position:absolute; z-index:-2; inset:-9px 7px 9px -7px; border: 9px solid rgba(247,80,35,.18); border-radius: 43% 57% 56% 44% / 48% 55% 45% 52%; transform: rotate(5deg); filter: blur(.3px); }
+.dizme_tm_about .left .image { position:relative; isolation:isolate; padding:9px; }
+.dizme_tm_about .left .image > img { display:block; width:100%; height:auto; object-fit:cover; border-radius: 18px 38px 18px 38px; box-shadow: 0 16px 40px rgba(0,0,0,.14); }
+.dizme_tm_about .left .image::before { content:""; position:absolute; inset:0; z-index:-1; border:5px solid rgba(247,80,35,.65); border-radius: 38px 12px 38px 12px; transform:rotate(-4deg); }
+.resume-education { margin: 18px 0 8px; padding: 16px 18px; border-left: 3px solid #f75023; background: rgba(247,80,35,.06); }
+.resume-education h4 { margin:0 0 6px; font-size:18px; }
+.resume-education p { margin:0; line-height:1.6; }
+@media (max-width: 767px) { .dizme_tm_hero .avatar .image { max-width: 310px; margin: 0 auto; } }
+
+.dizme_tm_hero .avatar .image .resume-tech-badge { display:flex; align-items:center; justify-content:center; min-width:68px; min-height:38px; padding:8px 12px; border-radius:10px; background:#fff; color:#222; font-size:12px; font-weight:700; box-shadow:0 8px 24px rgba(0,0,0,.14); }
+.dizme_tm_hero .avatar .image .resume-tech-badge.aws { top:10%; left:-4%; }
+.dizme_tm_hero .avatar .image .resume-tech-badge.terraform { top:48%; right:-8%; }
+.dizme_tm_hero .avatar .image .resume-tech-badge.docker { bottom:4%; left:4%; }
+
+/* Projects section styling */
+.dizme_tm_portfolio .resume-projects-grid { display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:28px; margin-top:44px; }
+.resume-project-card { display:flex; flex-direction:column; border-radius:14px; overflow:hidden; border:1px solid rgba(255,255,255,.08); background:rgba(255,255,255,.025); box-shadow:0 12px 32px rgba(0,0,0,.18); transition:transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
+.resume-project-card:hover { transform:translateY(-4px); border-color:rgba(247,80,35,.5); box-shadow:0 18px 38px rgba(0,0,0,.28); }
+.resume-project-media { position:relative; aspect-ratio:16 / 10; overflow:hidden; background:#171821; }
+.resume-project-media img { width:100%; height:100%; object-fit:cover; display:block; transition:transform .35s ease; }
+.resume-project-card:hover .resume-project-media img { transform:scale(1.04); }
+.resume-project-content { display:flex; flex-direction:column; flex:1 1 auto; padding:24px 26px 26px; }
+.resume-project-stack { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.resume-project-stack span { font-size:12px; font-weight:600; color:#f75023; background:rgba(247,80,35,.13); padding:4px 10px; border-radius:999px; }
+.resume-project-content h3 { font-size:20px; margin:0 0 8px; }
+.resume-project-content p { margin:0 0 18px; font-size:15px; line-height:1.6; opacity:.88; flex:1 1 auto; }
+.resume-project-cta { display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:600; color:#f75023; text-decoration:none; }
+.resume-project-cta:hover { text-decoration:underline; }
+@media (max-width: 900px) { .dizme_tm_portfolio .resume-projects-grid { grid-template-columns:1fr; gap:22px; } }
+@media (max-width: 767px) { .resume-project-content { padding:20px; } }
+</style></head>
+<body>
+<!-- PRELOADER -->
+<div id="preloader">
+<div class="loader_line"></div>
+</div>
+<!-- /PRELOADER -->
+<!-- WRAPPER ALL -->
+<div class="dizme_tm_all_wrap" data-magic-cursor="show">
+<!-- MOBILE MENU -->
+<div class="dizme_tm_mobile_menu">
+<div class="mobile_menu_inner">
+<div class="mobile_in">
+<div class="logo">
+<a href="#"><img alt="" src="img/logo/logo.png"/></a>
+</div>
+<div class="trigger">
+<div class="hamburger hamburger--slider">
+<div class="hamburger-box">
+<div class="hamburger-inner"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="dropdown">
+<div class="dropdown_inner">
+<ul class="anchor_nav">
+<li class="current"><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#service">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+<li class="download_cv"><a download="" href="https://www.rosesharonanchi.com/resume.pdf" rel="noopener noreferrer" target="_blank"><span>Download CV</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+<!-- /MOBILE MENU -->
+<!-- HEADER -->
+<div class="dizme_tm_header">
+<div class="container">
+<div class="inner">
+<div class="logo">
+<a href="#"><img alt="" src="img/logo/logo.png"/></a>
+</div>
+<div class="menu">
+<ul class="anchor_nav">
+<li class="current"><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#service">Skills</a></li>
+<li><a href="#contact">Contact</a></li>
+<li class="download_cv"><a download="" href="https://www.rosesharonanchi.com/resume.pdf" rel="noopener noreferrer" target="_blank"><span>Download CV</span></a></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<!-- /HEADER -->
+<!-- HERO -->
+<div class="dizme_tm_section" id="home">
+<div class="dizme_tm_hero">
+<div class="background" data-img-url="img/slider/1.jpg"></div>
+<div class="container">
+<div class="content">
+<div class="details">
+<div class="hello">
+<h3 class="orangeText">Hello, I'm</h3>
+</div>
+<div class="name">
+<h3>Rose Sharon Anchi</h3>
+</div>
+<div class="job">
+<p>Cloud &amp; Software Engineer based in Buea, Cameroon</p>
+</div>
+<div class="text">
+<p>A curious and determined Cloud and Software Engineer focused on building scalable applications and managing cloud infrastructure. Skilled in React, Next.js, AWS services including EC2, VPC and IAM, Terraform, Docker, and GitHub Actions. I enjoy cloud automation, infrastructure as code, and DevOps practices.</p>
+</div>
+<div class="button">
+<div class="dizme_tm_button">
+<a class="anchor" href="#about"><span>About Me</span></a>
+</div>
+<div class="social">
+    <ul>
+        <li>
+            <a aria-label="GitHub"
+               href="https://github.com/rosesharonanchi"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="img/icons/github.svg" alt="GitHub">
+            </a>
+        </li>
+
+        <li>
+            <a aria-label="LinkedIn"
+               href="https://www.linkedin.com/in/rose-sharon-anchi"
+               target="_blank"
+               rel="noopener noreferrer">
+                <img src="img/icons/linkedin.svg" alt="LinkedIn">
+            </a>
+        </li>
+    </ul>
+</div>
+</div>
+</div>
+<div class="avatar">
+<div class="image">
+<img alt="Portrait of Rose Sharon Anchi" src="img/slider/avatar.png"/>
+
+
+
+<span class="skills aws anim_moveBottom resume-tech-badge">AWS</span><span class="skills terraform anim_moveBottom resume-tech-badge">Terraform</span><span class="skills docker anim_moveBottom resume-tech-badge">Docker</span></div>
+</div>
+</div>
+</div>
+<div class="dizme_tm_down">
+<a class="anchor" href="#about">
+<svg height="100%" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;" version="1.1" viewbox="0 0 247 390" width="26px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<path d="M123.359,79.775l0,72.843" id="wheel" style="fill:none;stroke:#000;stroke-width:20px;"></path>
+<path d="M236.717,123.359c0,-62.565 -50.794,-113.359 -113.358,-113.359c-62.565,0 -113.359,50.794 -113.359,113.359l0,143.237c0,62.565 50.794,113.359 113.359,113.359c62.564,0 113.358,-50.794 113.358,-113.359l0,-143.237Z" id="mouse" style="fill:none;stroke:#000;stroke-width:20px;"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<!-- HERO -->
+<!-- ABOUT -->
+<div class="dizme_tm_section" id="about">
+<div class="dizme_tm_about">
+<div class="container">
+<div class="wrapper">
+<div class="left">
+<div class="image">
+<img alt="Rose Sharon Anchi" src="img/about/1.jpg"/>
+<div class="numbers year">
+<div class="wrapper">
+<!-- <h3>3.51</h3>
+<span class="name">B.Tech GPA / 4.0</span> -->
+</div>
+</div>
+<div class="numbers project">
+<div class="wrapper">
+<h3>2025</h3>
+<span class="name">Graduated · University of Buea</span>
+</div>
+</div>
+</div>
+</div>
+<div class="right">
+<div class="title wow fadeInUp" data-wow-duration="1s">
+<span>Cloud &amp; Software Engineer</span>
+<h3>Building Scalable Applications &amp; Cloud Infrastructure</h3>
+</div>
+<div class="text wow fadeInUp" data-wow-duration="1s">
+<p>A curious and determined Cloud and Software Engineer focused on building scalable applications and managing cloud infrastructure. I work with modern frontend technologies and cloud services, with a strong interest in cloud automation, infrastructure as code, and DevOps practices.</p>
+</div>
+<div class="dizme_tm_button wow fadeInUp" data-wow-duration="1s">
+<a class="anchor" href="#contact"><span>Hire Me</span></a>
+</div><div class="resume-education"><h4>Education</h4><p>University of Buea · 2022–2025 · B.Tech in Software Engineering · GPA: 3.51 / 4.0</p></div>
+</div>
+</div>
+</div>
+<div class="brush_1 wow fadeInLeft" data-wow-duration="1s"><img alt="" src="img/brushes/about/1.png"/></div>
+<div class="brush_2 wow fadeInRight" data-wow-duration="1s"><img alt="" src="img/brushes/about/2.png"/></div>
+</div>
+</div>
+<!-- /ABOUT -->
+<!-- PORTFOLIO -->
+<div class="dizme_tm_section" id="portfolio">
+<div class="dizme_tm_portfolio">
+<div class="container">
+<div class="dizme_tm_main_title" data-align="center">
+<span>Projects</span>
+<h3>Featured Projects</h3>
+<p>Selected projects built with modern web technologies.</p>
+</div>
+<div class="resume-projects-grid wow fadeInUp" data-wow-duration="1s">
+<article class="resume-project-card">
+<a class="resume-project-media" href="https://github.com/Gambi18/Campus-Marketplace" rel="noopener noreferrer" target="_blank">
+<img alt="Student Marketplace" src="img/portfolio/1.jpg"/>
+</a>
+<div class="resume-project-content">
+<div class="resume-project-stack">
+<span>Next.js</span>
+<span>PostgreSQL</span>
+<span>Golang</span>
+</div>
+<h3>Student Marketplace</h3>
+<p>A campus marketplace platform for students to buy, sell, and browse listings with a responsive interface.</p>
+<a class="resume-project-cta" href="https://github.com/Gambi18/Campus-Marketplace" rel="noopener noreferrer" target="_blank">Explore on GitHub →</a>
+</div>
+</article>
+<article class="resume-project-card">
+<a class="resume-project-media" href="https://github.com/rosesharonanchi/react-tutorial-c5" rel="noopener noreferrer" target="_blank">
+<img alt="Finance Tracker App" src="img/portfolio/2.jpg"/>
+</a>
+<div class="resume-project-content">
+<div class="resume-project-stack">
+<span>Next.js</span>
+<span>PostgreSQL</span>
+<span>Golang</span>
+</div>
+<h3>Finance Tracker App</h3>
+<p>A personal finance tracking application designed to organize expenses, monitor balances, and stay on top of spending.</p>
+<a class="resume-project-cta" href="https://github.com/rosesharonanchi/react-tutorial-c5" rel="noopener noreferrer" target="_blank">Explore on GitHub →</a>
+</div>
+</article>
+</div>
+</div>
+<div class="brush_1 wow zoomIn" data-wow-duration="1s"><img alt="" src="img/brushes/portfolio/1.png"/></div>
+<div class="brush_2 wow fadeInRight" data-wow-duration="1s"><img alt="" src="img/brushes/portfolio/2.png"/></div>
+</div>
+</div>
+<!-- /PORTFOLIO -->
+<!-- SKILLS -->
+<div class="dizme_tm_section">
+<div class="dizme_tm_skills">
+<div class="container">
+<div class="wrapper">
+<div class="left">
+<div class="dizme_tm_main_title wow fadeInUp" data-align="left" data-wow-duration="1s">
+<span>Technical Skills</span>
+<h3>Cloud, DevOps &amp; Software Skills</h3>
+<p>Languages, application development technologies, and cloud infrastructure tools.</p>
+</div>
+<div class="dodo_progress wow fadeInUp" data-wow-duration="1s"><div class="progress_inner" data-color="#f75023" data-value="88"><span><span class="label">HTML / CSS</span><span class="number">Frontend</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#1cbe59" data-value="88"><span><span class="label">JavaScript</span><span class="number">Language</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#8067f0" data-value="88"><span><span class="label">Python</span><span class="number">Language</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#f75023" data-value="88"><span><span class="label">React.js / Next.js</span><span class="number">Frontend</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#1cbe59" data-value="75"><span><span class="label">Node.js</span><span class="number">Backend</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#8067f0" data-value="75"><span><span class="label">Go (Golang)</span><span class="number">Backend</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#f75023" data-value="75"><span><span class="label">AWS (EC2, VPC, IAM)</span><span class="number">Cloud</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#1cbe59" data-value="75"><span><span class="label">Terraform</span><span class="number">Infrastructure as Code</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#8067f0" data-value="75"><span><span class="label">Docker</span><span class="number">Containers</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div><div class="progress_inner" data-color="#f75023" data-value="75"><span><span class="label">GitHub Actions</span><span class="number">CI/CD</span></span><div class="background"><div class="bar"><div class="bar_in"></div></div></div></div></div>
+</div>
+<div class="right">
+<img alt="" src="img/skills/1.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- /SKILLS -->
+<!-- SERVICES -->
+<div class="dizme_tm_section" id="service">
+<div class="dizme_tm_services">
+<div class="container">
+<div class="dizme_tm_main_title" data-align="center">
+<span>Skills &amp; Qualifications</span>
+<h3>More About My Toolkit</h3>
+<p>Technical strengths, professional skills, languages, and certification.</p>
+</div>
+<div class="service_list">
+<ul><li class="wow fadeInLeft" data-wow-duration="1s"><div class="list_inner tilt-effect"><span class="icon"><img alt="" class="svg" src="img/svg/service/anchor.svg"/><img alt="" class="back" src="img/brushes/service/1.png"/></span><div class="title"><h3>Cloud &amp; DevOps</h3></div><div class="text"><p>AWS, EC2, VPC configuration, IAM security, Terraform, Docker, and GitHub Actions CI/CD.</p></div></div></li><li class="wow fadeInRight" data-wow-duration="1s"><div class="list_inner tilt-effect"><span class="icon"><img alt="" class="svg" src="img/svg/service/physics.svg"/><img alt="" class="back" src="img/brushes/service/2.png"/></span><div class="title"><h3>Software Development</h3></div><div class="text"><p>HTML/CSS, Python, JavaScript, React.js, Node.js, and Go.</p></div></div></li><li class="wow fadeInLeft" data-wow-duration="1s"><div class="list_inner tilt-effect"><span class="icon"><img alt="" class="svg" src="img/svg/service/contact.svg"/><img alt="" class="back" src="img/brushes/service/3.png"/></span><div class="title"><h3>Soft Skills</h3></div><div class="text"><p>Problem solving, critical thinking, team collaboration, and adaptability.</p></div></div></li><li class="wow fadeInRight" data-wow-duration="1s"><div class="list_inner tilt-effect"><span class="icon"><img alt="" class="svg" src="img/svg/service/web.svg"/><img alt="" class="back" src="img/brushes/service/4.png"/></span><div class="title"><h3>Languages</h3></div><div class="text"><p>English and French.</p></div></div></li><li class="wow fadeInLeft" data-wow-duration="1s"><div class="list_inner tilt-effect"><span class="icon"><img alt="" class="svg" src="img/svg/service/web.svg"/><img alt="" class="back" src="img/brushes/service/5.png"/></span><div class="title"><h3>Certification</h3></div><div class="text"><p>Introduction to Python Certificate · Sololearn.</p></div></div></li></ul>
+</div>
+</div>
+<div class="brush_1 wow fadeInLeft" data-wow-duration="1s"><img alt="" src="img/brushes/service/5.png"/></div>
+<div class="brush_2 wow zoomIn" data-wow-duration="1s"><img alt="" src="img/brushes/service/6.png"/></div>
+</div>
+</div>
+<!-- /SERVICES -->
+<!-- TESTIMONIALS -->
+<!-- /TESTIMONIALS -->
+
+<!-- NEWS -->
+<!-- /NEWS -->
+<!-- SUBSCRIBE -->
+<!-- /SUBSCRIBE -->
+<!-- CONTACT -->
+<div class="dizme_tm_section" id="contact">
+<div class="dizme_tm_contact">
+<div class="container">
+<div class="dizme_tm_main_title" data-align="center">
+<span>Contact Me</span>
+<h3>Let's Connect</h3>
+<p>Let’s work together. Reach out to discuss opportunities, projects, or collaboration.</p>
+</div>
+<div class="contact_inner">
+<div class="left wow fadeInLeft" data-wow-duration="1s">
+<ul>
+<li>
+<div class="list_inner">
+<div class="icon orangeBackground">
+<i class="icon-location orangeText"></i>
+</div>
+<div class="short">
+<h3>Location</h3>
+<span>Buea, Cameroon</span>
+</div>
+</div>
+</li>
+<li>
+<div class="list_inner">
+<div class="icon greenBackground">
+<i class="icon-mail-1 greenText"></i>
+</div>
+<div class="short">
+<h3>Email</h3>
+<span><a href="mailto:hello@rosesharonanchi.com">hello@rosesharonanchi.com</a></span>
+</div>
+</div>
+</li>
+<li><div class="list_inner"><div class="icon greenBackground"><i class="icon-phone greenText"></i></div><div class="short"><h3>Phone</h3><span><a href="tel:+237653522360">+237-653-522-360</a></span></div></div></li></ul>
+</div>
+<div class="right wow fadeInRight" data-wow-duration="1s">
+<div class="fields">
+<form action="/" autocomplete="off" class="contact_form" id="contact_form" method="post">
+<div class="returnmessage" data-success="Your message has been received, We will contact you soon."></div>
+<div class="empty_notice"><span>Please Fill Required Fields</span></div>
+<div class="input_list">
+<ul>
+<li><input id="name" placeholder="Your Name" type="text"/></li>
+<li><input id="email" placeholder="Your Email" type="text"/></li>
+<li><input id="phone" placeholder="Your Phone" type="number"/></li>
+<li><input id="subject" placeholder="Subject" type="text"/></li>
+</ul>
+</div>
+<div class="message_area">
+<textarea id="message" placeholder="Write your message here"></textarea>
+</div>
+<div class="dizme_tm_button">
+<a href="#" id="send_message"><span>Submit Now</span></a>
+</div>
+</form>
+</div>
+</div>
+<div class="brush_2 wow fadeInRight" data-wow-duration="1s"><img alt="" src="img/brushes/contact/2.png"/></div>
+</div>
+<div class="dizme_tm_map wow fadeInUp" data-wow-duration="1s">
+<div class="mapouter"><div class="gmap_canvas"><iframe frameborder="0" height="375" id="gmap_canvas" marginheight="0" marginwidth="0" scrolling="no" src="https://maps.google.com/maps?q=Buea%2C%20Cameroon&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed" width="100%"></iframe><a href="https://www.embedgooglemap.net/blog/divi-discount-code-elegant-themes-coupon"></a><br/><style>.mapouter{position:relative;text-align:right;height:375px;width:100%;}</style><a href="https://www.embedgooglemap.net">how to add google map</a><style>.gmap_canvas {overflow:hidden;background:none!important;height:375px;width:100%;}</style></div></div>
+<!-- Get your API here https://www.embedgooglemap.net -->
+</div>
+</div>
+<div class="brush_1 wow fadeInLeft" data-wow-duration="1s"><img alt="" src="img/brushes/contact/1.png"/></div>
+</div>
+</div>
+<!-- /CONTACT -->
+<!-- COPYRIGHT -->
+<div class="dizme_tm_section">
+<div class="dizme_tm_copyright">
+<div class="container">
+<div class="inner">
+<div class="left wow fadeInLeft" data-wow-duration="1s">
+<p>© 2026 Rose Sharon Anchi. All rights reserved.</p>
+</div>
+<div class="right wow fadeInRight" data-wow-duration="1s">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- /COPYRIGHT -->
+<!-- CURSOR -->
+<div class="mouse-cursor cursor-outer"></div>
+<div class="mouse-cursor cursor-inner"></div>
+<!-- /CURSOR -->
+<!-- TOTOP -->
+<div class="progressbar">
+<a href="#"><span class="text">To Top</span></a>
+<span class="line"></span>
+</div>
+<!-- /TOTOP -->
+</div>
+<!-- / WRAPPER ALL -->
+<!-- SCRIPTS -->
+<script src="js/jquery.js"></script>
+<!--[if lt IE 10]> <script type="text/javascript" src="js/ie8.js"></script> <![endif]-->
+<script src="js/plugins.js"></script>
+<script src="js/init.js"></script>
+<!-- /SCRIPTS -->
+</body>
+</html>
