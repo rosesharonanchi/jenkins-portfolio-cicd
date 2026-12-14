@@ -67,13 +67,47 @@ pipeline {
         }
     }
 
-    post {
-        success {
-            echo 'Portfolio pipeline completed successfully!'
-        }
+   
+post {
+    success {
+        echo 'Portfolio pipeline completed successfully!'
 
-        failure {
-            echo 'Portfolio pipeline failed!'
+        withCredentials([
+            string(
+                credentialsId: 'slack-webhook',
+                variable: 'SLACK_WEBHOOK'
+            )
+        ]) {
+            sh '''
+                set +x
+
+                curl -fsS -X POST \
+                  -H 'Content-type: application/json' \
+                  --data "{\"text\":\"SUCCESS: ${JOB_NAME} Build #${BUILD_NUMBER} completed successfully. ${BUILD_URL}\"}" \
+                  "$SLACK_WEBHOOK"
+            '''
         }
     }
+
+    failure {
+        echo 'Portfolio pipeline failed!'
+
+        withCredentials([
+            string(
+                credentialsId: 'slack-webhook',
+                variable: 'SLACK_WEBHOOK'
+            )
+        ]) {
+            sh '''
+                set +x
+
+                curl -fsS -X POST \
+                  -H 'Content-type: application/json' \
+                  --data "{\"text\":\"FAILED: ${JOB_NAME} Build #${BUILD_NUMBER} failed. Check ${BUILD_URL}\"}" \
+                  "$SLACK_WEBHOOK"
+            '''
+        }
+    }
+}
+
 }
