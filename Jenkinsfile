@@ -73,18 +73,16 @@ post {
         echo 'Portfolio pipeline completed successfully!'
 
         withCredentials([
-            string(
-                credentialsId: 'slack-webhook',
-                variable: 'SLACK_WEBHOOK'
-            )
+            string(credentialsId: 'slack-webhook', variable: 'SLACK_WEBHOOK')
         ]) {
             sh '''
                 set +x
 
                 curl -fsS -X POST \
-                  -H 'Content-type: application/json' \
-                  --data "{\"text\":\"SUCCESS: ${JOB_NAME} Build #${BUILD_NUMBER} completed successfully. ${BUILD_URL}\"}" \
-                  "$SLACK_WEBHOOK"
+                    -H 'Content-type: application/json' \
+                    --data '{"text":"SUCCESS: '"$JOB_NAME"' Build #'"$BUILD_NUMBER"' completed successfully. '"$BUILD_URL"'"}' \
+                    "$SLACK_WEBHOOK" \
+                    || echo "Slack notification could not be delivered"
             '''
         }
     }
@@ -93,18 +91,16 @@ post {
         echo 'Portfolio pipeline failed!'
 
         withCredentials([
-            string(
-                credentialsId: 'slack-webhook',
-                variable: 'SLACK_WEBHOOK'
-            )
+            string(credentialsId: 'slack-webhook', variable: 'SLACK_WEBHOOK')
         ]) {
             sh '''
                 set +x
 
                 curl -fsS -X POST \
-                  -H 'Content-type: application/json' \
-                  --data "{\"text\":\"FAILED: ${JOB_NAME} Build #${BUILD_NUMBER} failed. Check ${BUILD_URL}\"}" \
-                  "$SLACK_WEBHOOK"
+                    -H 'Content-type: application/json' \
+                    --data '{"text":"FAILED: '"$JOB_NAME"' Build #'"$BUILD_NUMBER"' failed. Check '"$BUILD_URL"'"}' \
+                    "$SLACK_WEBHOOK" \
+                    || echo "Slack notification could not be delivered"
             '''
         }
     }
